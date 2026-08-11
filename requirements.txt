@@ -4,4 +4,5 @@ sqlmodel
 psycopg2-binary
 alembic
 python-dotenv
+bcrypt==4.3.0
 pydantic

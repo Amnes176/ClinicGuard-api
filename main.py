@@ -218,7 +218,7 @@ def create_patient(
     log_action(
     session=session,
     user_id=current_user.id,
-    patient_id=patient.id,
+    patient_id=Patient.id,
     action="VIEW",
     ip_address=request.client.host,
 )

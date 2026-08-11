@@ -1,0 +1,7 @@
+tapi
+uvicorn
+sqlmodel
+psycopg2-binary
+alembic
+python-dotenv
+pydantic
